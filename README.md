@@ -1,75 +1,154 @@
-# Workconnect – Local Jobs and Services Platform
+WorkConnect – Full Stack Job & Service Marketplace
 
-## About the Project
+Connecting Customers with Skilled Workers Through a Smart Digital Platform.
 
-Workconnect is a web-based platform designed to connect people looking for local jobs with individuals who provide services.
+WorkConnect is a full-stack web application designed to bridge the gap between customers looking for services and skilled workers offering their expertise. The platform provides a centralized environment where customers can post jobs, workers can discover opportunities, submit applications, and manage their work progress.
 
-The platform aims to make it easier for users to discover local employment opportunities and find service professionals such as plumbers, electricians, drivers, and other workers.
+Our goal is to make finding services and hiring skilled professionals easier, faster, and more reliable.
 
-## Objectives
+ Key Features
 
-- Connect job seekers with local opportunities.
-- Help customers discover local service providers.
-- Make local job and service discovery easier.
-- Provide a simple and user-friendly interface.
+ User Authentication
 
-## Technology Stack
+- User registration and login.
+- JWT-based authentication.
+- Role-based access for Customers and Workers.
+- Secure API access.
 
-- **Frontend:** React.js
-- **Programming Language:** JavaScript
-- **Styling:** CSS
-- **Development Tools:** VS Code / Node.js
+ Customer Module
 
-## Project Structure
+- Register and manage customer accounts.
+- Post service requirements and job opportunities.
+- View available workers.
+- Review job applications.
+- Track job progress and status.
 
-```text
-workconnect/
-├── public/
+ Worker Module
+
+- Create and manage worker profiles.
+- Explore available job opportunities.
+- Apply for jobs.
+- Track application status.
+- Manage ongoing work.
+
+ Job Management
+
+- Create and manage job postings.
+- Job application management.
+- Track job status and progress.
+- Customer-worker interaction workflow.
+
+ Technology Stack
+
+Category| Technologies
+Frontend| React.js, JavaScript
+Backend| Java, Spring Boot
+Security| Spring Security, JWT
+Database| SQL / Relational Database
+Build Tool| Maven
+API| REST API
+Version Control| Git & GitHub
+
+ Project Architecture
+
+The application follows a full-stack architecture:
+
+Frontend (React.js)
+↓ REST API Requests
+Backend (Java Spring Boot)
+↓
+Controllers → Services → Repositories
+↓
+Database
+
+ Backend Structure
+
+backend/
 ├── src/
-│   ├── components/
-│   ├── App.jsx
-│   └── ...
-├── index.html
-├── package.json
-└── vite.config.js
-```
+│   └── main/
+│       ├── java/com/workconnect/backend/
+│       │   ├── controllers/
+│       │   ├── dto/
+│       │   ├── entities/
+│       │   ├── repositories/
+│       │   ├── security/
+│       │   └── config/
+│       └── resources/
+│           └── application.properties
+├── pom.xml
+└── README.md
 
-## Getting Started
+ Getting Started
 
-Clone the repository:
+Prerequisites
 
-```bash
-git clone https://github.com/abhinavabhi2003/workconnect.git
-```
+- Java JDK
+- Maven
+- Node.js and npm
+- SQL Database
+- Git
 
-Navigate to the project directory:
+1. Clone the Repository
 
-```bash
-cd workconnect
-```
+git clone https://github.com/Genesisdoss/workconnect
+
+2. Backend Setup
+
+Navigate to the backend directory:
+
+cd backend
+
+Configure your database credentials in "application.properties".
+
+Run the Spring Boot application:
+
+mvn clean spring-boot:run
+
+3. Frontend Setup
+
+Navigate to the frontend directory:
+
+cd frontend
 
 Install dependencies:
 
-```bash
 npm install
-```
 
-Run the development server:
+Start the development server:
 
-```bash
 npm run dev
-```
 
-## Future Improvements
+ Security
 
-- User registration and login.
-- Job posting and application features.
-- Service provider profiles.
-- Database integration.
-- Search and filtering functionality.
+- JWT-based authentication.
+- Role-based authorization.
+- Protected REST API endpoints.
+- Secure user authentication workflow.
 
-## Author
+ Project Objectives
 
-**Abhinav P.S.**
+- Simplify the process of finding skilled professionals.
+- Provide workers with accessible job opportunities.
+- Improve transparency in job applications and progress tracking.
+- Build a scalable full-stack service marketplace.
 
-GitHub: https://github.com/abhinavabhi2003
+ Future Enhancements
+
+- Real-time chat between customers and workers.
+- Online payment integration.
+- Worker ratings and reviews.
+- Advanced job search and filtering.
+- Real-time notifications.
+- AI-powered worker recommendations.
+
+ Development
+
+WorkConnect is developed as a collaborative full-stack development project, combining modern frontend technologies with Java Spring Boot backend development.
+
+ License
+
+This project is developed for educational and portfolio purposes.
+
+---
+
+WorkConnect – Connecting People, Creating Opportunities. 
